@@ -1,0 +1,105 @@
+<h2 class="sr-only">先行予約LP案：予約2商品を別枠で表示し、その他の商品は2商品ずつジグザグ配置で矢印操作の横スライドにした画面</h2>
+<div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1.5rem; display: flex; justify-content: center;">
+  <div style="width: 320px; background: var(--color-background-primary); border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-lg); overflow: hidden;">
+
+    <div style="padding: 13px 0; text-align: center; border-bottom: 0.5px solid var(--color-border-tertiary);">
+      <div style="font-size: 18px; font-weight: 500; letter-spacing: 2px;">PRADA</div>
+    </div>
+
+    <div id="v-scroll" style="height: 444px; overflow-y: auto;">
+
+      <div style="position: sticky; top: 0; z-index: 8; background: var(--color-background-info); color: var(--color-text-info); font-size: 11px; padding: 7px 14px; border-bottom: 0.5px solid var(--color-border-tertiary);"><i class="ti ti-circle-check" aria-hidden="true"></i> 選択中：<span id="sel-name">商品①</span></div>
+
+      <div style="padding: 12px 14px;">
+        <div style="height: 92px; background: var(--color-background-secondary); border-radius: var(--border-radius-md); display:flex; align-items:center; justify-content:center; color: var(--color-text-tertiary); font-size: 11px;">メインビジュアル（フェードイン）</div>
+        <div style="font-size: 11px; color: var(--color-text-secondary); margin-top: 8px; line-height: 1.6;">Line ID連携のお客様限定<br>コラボ商品先行予約受付</div>
+      </div>
+
+      <div style="padding: 0 14px 4px;">
+        <div style="font-size: 12px; font-weight: 500; margin-bottom: 8px;">先行予約できる2商品</div>
+        <div style="border:0.5px solid var(--color-border-secondary); border-radius:var(--border-radius-md); background:var(--color-background-secondary); padding:12px;">
+          <div class="feat" data-p="商品①" style="display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:center; padding:6px; border-radius:6px; cursor:pointer; border:2px solid var(--color-border-info); background:var(--color-background-info);">
+            <div><div style="height:54px;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:4px;"></div><div style="margin-top:5px;font-size:9px;padding:2px 6px;border-radius:8px;background:var(--color-background-info);color:var(--color-text-info);display:inline-block;">先行予約可能</div></div>
+            <div style="font-size:10px; line-height:1.6;"><div style="font-weight:500;">商品詳細</div><div style="color:var(--color-text-info);">PRADA EXCLUSIVE</div><div style="color:var(--color-text-secondary);">¥〜〜<br>〜〜</div></div>
+          </div>
+          <div class="feat" data-p="商品②" style="display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:center; padding:6px; margin-top:8px; border-radius:6px; cursor:pointer; border:0.5px solid transparent;">
+            <div style="font-size:10px; line-height:1.6;"><div style="font-weight:500;">商品詳細</div><div style="color:var(--color-text-info);">PRADA EXCLUSIVE</div><div style="color:var(--color-text-secondary);">¥〜〜<br>〜〜</div></div>
+            <div><div style="height:54px;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:4px;"></div><div style="margin-top:5px;font-size:9px;padding:2px 6px;border-radius:8px;background:var(--color-background-info);color:var(--color-text-info);display:inline-block;">先行予約可能</div></div>
+          </div>
+          <div style="text-align:center;font-size:10px;color:var(--color-text-secondary);margin-top:8px;">本ページ下部から先行予約ができます</div>
+        </div>
+      </div>
+
+      <div style="padding: 14px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+          <div style="font-size: 12px; font-weight: 500;">全アイテム</div>
+          <div style="font-size:11px; color:var(--color-text-tertiary);"><span id="pg-now">1</span> / 4</div>
+        </div>
+
+        <div style="position:relative;">
+          <div id="h-scroll" style="display:flex; overflow-x:auto; scroll-snap-type:x mandatory; border:0.5px solid var(--color-border-tertiary); border-radius:var(--border-radius-md);">
+
+            <div style="flex:0 0 100%; scroll-snap-align:start; box-sizing:border-box; padding:12px; display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品③</div></div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品④</div></div>
+            </div>
+
+            <div style="flex:0 0 100%; scroll-snap-align:start; box-sizing:border-box; padding:12px; display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑤</div></div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑥</div></div>
+            </div>
+
+            <div style="flex:0 0 100%; scroll-snap-align:start; box-sizing:border-box; padding:12px; display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑦</div></div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑧</div></div>
+            </div>
+
+            <div style="flex:0 0 100%; scroll-snap-align:start; box-sizing:border-box; padding:12px; display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑨</div></div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div style="font-size:10px;line-height:1.7;color:var(--color-text-secondary);"><div style="font-weight:500;color:var(--color-text-primary);">商品詳細</div>¥〜〜<br>〜〜</div>
+              <div><div style="height:64px;border:1px solid var(--color-border-secondary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px;">商品⑩</div></div>
+            </div>
+
+          </div>
+
+          <button id="prev" aria-label="前へ" style="position:absolute; left:6px; top:50%; transform:translateY(-50%); width:30px; height:30px; padding:0; border-radius:50%; background:var(--color-background-primary); display:flex; align-items:center; justify-content:center;"><i class="ti ti-chevron-left" aria-hidden="true"></i></button>
+          <button id="next" aria-label="次へ" style="position:absolute; right:6px; top:50%; transform:translateY(-50%); width:30px; height:30px; padding:0; border-radius:50%; background:var(--color-background-primary); display:flex; align-items:center; justify-content:center;"><i class="ti ti-chevron-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div style="border-top: 0.5px solid var(--color-border-tertiary); padding: 14px; background: var(--color-background-secondary);">
+        <div style="font-size:11px; color:var(--color-text-secondary); margin-bottom:8px;">予約する商品：<span id="sel-name2" style="color:var(--color-text-primary);">商品①</span></div>
+        <div style="background:var(--color-text-primary); color:var(--color-background-primary); text-align:center; font-size:13px; font-weight:500; padding:12px 0; border-radius:var(--border-radius-md);">応募する</div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var hs = document.getElementById('h-scroll');
+  var prev = document.getElementById('prev');
+  var next = document.getElementById('next');
+  var pg = document.getElementById('pg-now');
+  function w(){ return hs.clientWidth; }
+  prev.addEventListener('click', function(){ hs.scrollBy({left:-w(), behavior:'smooth'}); });
+  next.addEventListener('click', function(){ hs.scrollBy({left:w(), behavior:'smooth'}); });
+  hs.addEventListener('scroll', function(){ var i = Math.round(hs.scrollLeft / w()) + 1; if(pg.textContent != i) pg.textContent = i; });
+
+  var feats = document.querySelectorAll('.feat');
+  var n1 = document.getElementById('sel-name');
+  var n2 = document.getElementById('sel-name2');
+  feats.forEach(function(c){ c.addEventListener('click', function(){
+    feats.forEach(function(x){ x.style.border='0.5px solid transparent'; x.style.background='transparent'; });
+    c.style.border='2px solid var(--color-border-info)'; c.style.background='var(--color-background-info)';
+    var p=c.getAttribute('data-p'); n1.textContent=p; n2.textContent=p;
+  }); });
+})();
+</script>
